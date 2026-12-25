@@ -1,0 +1,106 @@
+{
+  "name": "battery_cooling",
+  "inlet": {
+    "pos": [
+      0,
+      0,
+      140
+    ],
+    "dir": [
+      1,
+      0,
+      0
+    ],
+    "up": [
+      0,
+      0,
+      1
+    ],
+    "section": {
+      "kind": "rect",
+      "w": 120,
+      "h": 50,
+      "corner": 12
+    }
+  },
+  "outlet": {
+    "pos": [
+      950,
+      180,
+      260
+    ],
+    "dir": [
+      1,
+      0,
+      0
+    ],
+    "up": [
+      0,
+      0,
+      1
+    ],
+    "section": {
+      "kind": "circle",
+      "w": 76
+    }
+  },
+  "wall": 1.6,
+  "min_wall": 1.2,
+  "straight_in": 40,
+  "straight_out": 50,
+  "n_ctrl": 11,
+  "degree": 3,
+  "clearance_gap": 5.0,
+  "min_bend_factor": 1.5,
+  "max_iter": 600,
+  "transition": [
+    0.2,
+    0.8
+  ],
+  "auto_transition": true,
+  "max_diffuser_half_angle_deg": 7.0,
+  "align_outlet_up": true,
+  "chord_tol": 0.05,
+  "angle_tol_deg": 5.0,
+  "density_g_cm3": 1.04,
+  "obstacles": [
+    {
+      "type": "box",
+      "name": "pedal box",
+      "min": [
+        250,
+        -250,
+        0
+      ],
+      "max": [
+        520,
+        250,
+        120
+      ]
+    },
+    {
+      "type": "box",
+      "name": "steering column",
+      "min": [
+        500.0,
+        -60.0,
+        150.0
+      ],
+      "max": [
+        560.0,
+        60.0,
+        420.0
+      ]
+    },
+    {
+      "type": "sphere",
+      "name": "ECU",
+      "c": [
+        760,
+        60,
+        220
+      ],
+      "r": 55
+    }
+  ]
+}

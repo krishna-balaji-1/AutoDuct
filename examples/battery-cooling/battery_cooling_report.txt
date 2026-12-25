@@ -1,0 +1,23 @@
+AutoDuct report: battery_cooling
+============================================================
+Centre-line length         : 983.6 mm
+Min bend radius            : 185.5 mm (required 180.0 mm)
+Router                     : feasible (1 candidate start(s) tried, 3 iterations on the winner)
+Outlet twist correction    : -0.1 deg
+Flow area in -> out        : 5365 -> 4158 mm2 (ratio 0.78)
+Hydraulic diameter in/out  : 69.5 / 72.7 mm
+Max diffuser half-angle    : 0.00 deg
+Min clearance to obstacles : 19.05 mm
+Tessellation               : 80 points/ring x 116 stations = 37120 triangles
+Volume / mass (solid wall) : 429293 mm3 / 446.5 g
+Centre of mass (x, y, z)   : (439.7, 98.3, 203.5) mm
+
+Checks:
+  [PASS] Mesh is watertight (every edge shared by 2 facets, opposite directions)  -  unmatched=0, duplicate=0
+  [PASS] Euler number = 0 (hollow tube is a genus-1 solid)  -  chi=0
+  [PASS] Facet orientation outward (signed volume > 0)  -  V=429293 mm3
+  [PASS] No degenerate facets  -  0
+  [PASS] Clearance to every keep-out volume >= gap  -  min=19.05 mm, required=5.0 mm
+  [PASS] Minimum bend radius >= required  -  R_min=185.5 mm, required=180.0 mm
+  [PASS] Diffuser half-angle <= limit  -  0.00 deg (limit 7.0 deg)
+  [PASS] Wall thickness >= printable minimum  -  1.60 mm (min 1.20 mm)

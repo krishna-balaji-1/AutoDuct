@@ -1,0 +1,90 @@
+{
+  "metrics": {
+    "name": "battery_cooling",
+    "path_length_mm": 983.5583792939444,
+    "min_bend_radius_mm": 185.51444910284968,
+    "required_bend_radius_mm": 180.0,
+    "router_feasible": true,
+    "router_iterations": 3,
+    "router_candidates_tried": 1,
+    "twist_correction_deg": -0.07747592422487677,
+    "inlet_flow_area_mm2": 5365.154511644873,
+    "outlet_flow_area_mm2": 4158.206539022616,
+    "area_ratio_out_over_in": 0.7750394755635425,
+    "hydraulic_diameter_in_mm": 69.45962180123392,
+    "hydraulic_diameter_out_mm": 72.74387383832462,
+    "max_diffuser_half_angle_deg": 5.088887490341627e-14,
+    "transition_fractions_used": [
+      0.2,
+      0.8
+    ],
+    "min_clearance_mm": 19.05062349231728,
+    "points_per_ring": 80,
+    "stations": 116,
+    "triangles": 37120,
+    "euler_characteristic": 0,
+    "watertight": true,
+    "volume_mm3": 429293.39456352714,
+    "surface_area_mm2": 534748.7642208552,
+    "mass_g_solid_walls": 446.46513034606824,
+    "centre_of_mass_mm": [
+      439.6580544217722,
+      98.2548094083964,
+      203.48631600253444
+    ],
+    "bbox_min_mm": [
+      0.0,
+      -60.0,
+      115.0
+    ],
+    "bbox_max_mm": [
+      950.0,
+      222.48550721228142,
+      298.0
+    ],
+    "all_checks_passed": true
+  },
+  "checks": [
+    {
+      "check": "Mesh is watertight (every edge shared by 2 facets, opposite directions)",
+      "passed": true,
+      "detail": "unmatched=0, duplicate=0"
+    },
+    {
+      "check": "Euler number = 0 (hollow tube is a genus-1 solid)",
+      "passed": true,
+      "detail": "chi=0"
+    },
+    {
+      "check": "Facet orientation outward (signed volume > 0)",
+      "passed": true,
+      "detail": "V=429293 mm3"
+    },
+    {
+      "check": "No degenerate facets",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "Clearance to every keep-out volume >= gap",
+      "passed": true,
+      "detail": "min=19.05 mm, required=5.0 mm"
+    },
+    {
+      "check": "Minimum bend radius >= required",
+      "passed": true,
+      "detail": "R_min=185.5 mm, required=180.0 mm"
+    },
+    {
+      "check": "Diffuser half-angle <= limit",
+      "passed": true,
+      "detail": "0.00 deg (limit 7.0 deg)"
+    },
+    {
+      "check": "Wall thickness >= printable minimum",
+      "passed": true,
+      "detail": "1.60 mm (min 1.20 mm)"
+    }
+  ],
+  "warnings": []
+}

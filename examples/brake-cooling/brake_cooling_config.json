@@ -1,0 +1,92 @@
+{
+  "name": "brake_cooling",
+  "inlet": {
+    "pos": [
+      0,
+      0,
+      0
+    ],
+    "dir": [
+      1,
+      0,
+      0
+    ],
+    "up": [
+      0,
+      0,
+      1
+    ],
+    "section": {
+      "kind": "rect",
+      "w": 70,
+      "h": 35,
+      "corner": 8
+    }
+  },
+  "outlet": {
+    "pos": [
+      320,
+      -210,
+      -30
+    ],
+    "dir": [
+      0,
+      -1,
+      0
+    ],
+    "up": [
+      0,
+      0,
+      1
+    ],
+    "section": {
+      "kind": "circle",
+      "w": 50
+    }
+  },
+  "wall": 1.6,
+  "min_wall": 1.2,
+  "straight_in": 30,
+  "straight_out": 40,
+  "n_ctrl": 9,
+  "degree": 3,
+  "clearance_gap": 5.0,
+  "min_bend_factor": 1.5,
+  "max_iter": 600,
+  "transition": [
+    0.2,
+    0.8
+  ],
+  "auto_transition": true,
+  "max_diffuser_half_angle_deg": 7.0,
+  "align_outlet_up": true,
+  "chord_tol": 0.05,
+  "angle_tol_deg": 5.0,
+  "density_g_cm3": 1.04,
+  "obstacles": [
+    {
+      "type": "box",
+      "name": "A-arm tube",
+      "min": [
+        90,
+        -150,
+        -95
+      ],
+      "max": [
+        230,
+        -40,
+        -45
+      ]
+    },
+    {
+      "type": "sphere",
+      "name": "upright",
+      "c": [
+        235,
+        -85,
+        0
+      ],
+      "r": 40
+    }
+  ]
+}
